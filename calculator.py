@@ -15,6 +15,8 @@ class Calculator:
         if b == 0:
             return "Cannot divide by zero!"
         return a / b
+    def module(self, a, b):
+        return a % b
 
 
 # ---- Main Program ----
@@ -26,4 +28,6 @@ b = float(input("Enter second number: "))
 print("Addition:", calc.add(a, b))
 print("Subtraction:", calc.subtract(a, b))
 print("Multiplication:", calc.multiply(a, b))
+
 print("Division:", calc.divide(a, b))
+print("Modulus:",calc.module(a,b))
